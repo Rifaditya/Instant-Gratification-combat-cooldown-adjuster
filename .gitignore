@@ -6,3 +6,6 @@ out/
 *.ipr
 *.iws
 *.iml
+Archive/
+Archive Jar of all versions/
+*.jar
