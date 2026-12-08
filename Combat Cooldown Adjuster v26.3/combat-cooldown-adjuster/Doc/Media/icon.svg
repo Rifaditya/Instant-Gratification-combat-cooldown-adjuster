@@ -1,17 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
-  <!-- IG: Combat Cooldown Adjuster | Dasik Studio Vector Icon -->
+  <!-- IG: Combat Cooldown Adjuster | Dasik Studio Keyword Icon -->
   <rect width="128" height="128" fill="#2A2C2E"/>
+  <rect x="7" y="7" width="114" height="114" rx="12" fill="none" stroke="#35383C" stroke-width="3"/>
   
-  <!-- Circular cooldown recharge arc with clean top-left arrow -->
-  <path d="M64 20 A44 44 0 1 1 20 64" fill="none" stroke="#A7AFB9" stroke-width="7.5" stroke-linecap="square"/>
-  <polygon points="20,52 11,68 29,68" fill="#A7AFB9"/>
-  <!-- Crisp diagonal sword centered -->
-  <g transform="translate(65,65) rotate(45)">
-    <polygon points="0,-40 7,-30 7,12 -7,12 -7,-30" fill="#FFFFFF"/>
-    <rect x="-17" y="12" width="34" height="6" rx="1.5" fill="#FFFFFF"/>
-    <rect x="-4" y="18" width="8" height="15" fill="#A7AFB9"/>
-    <rect x="-7" y="32" width="14" height="6" rx="1.5" fill="#FFFFFF"/>
-  </g>
-
+  <!-- Collection prefix pill -->
+  <rect x="34" y="18" width="60" height="22" rx="4" fill="#D0D6DF"/>
+  <text x="64" y="34" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-weight="900" font-size="14" letter-spacing="1.5" fill="#2A2C2E">IG:</text>
+  <text x="64" y="85" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-weight="900" font-size="25" letter-spacing="-0.8" fill="#FFFFFF">CDOWN</text>
+  <rect x="26" y="108" width="76" height="3.5" rx="1.5" fill="#A7AFB9" opacity="0.6"/>
 </svg>
