@@ -48,7 +48,7 @@
 
 ---
 
-## ⚖️ 开源协议与版权归属
+## ⚖️ 授权协议与版权归属
 * **作者**: Dasik (Rifaditya)
-* **开源协议**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
+* **授权协议**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **主站主页**: [[返回英文总主页|Home]]
