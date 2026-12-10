@@ -50,5 +50,5 @@ Gemäß unserer **1 Jar 1 Version**-Architektur verfügt jeder Versionsanker üb
 
 ## ⚖️ Lizenz & Urheber
 * **Autor**: Dasik (Rifaditya)
-* **Lizenz**: GNU General Public License v3.0 (GPLv3)
+* **Lizenz**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Hauptseite**: [[Zurück zum englischen Portal|Home]]

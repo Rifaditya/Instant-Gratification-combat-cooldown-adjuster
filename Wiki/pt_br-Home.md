@@ -50,5 +50,5 @@ Seguindo o padrão **1 Jar 1 Version**, cada versão possui documentação dedic
 
 ## ⚖️ Licença & Autoria
 * **Autor**: Dasik (Rifaditya)
-* **Licença**: GNU General Public License v3.0 (GPLv3)
+* **Licença**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Página Inicial**: [[Voltar ao Portal em Inglês|Home]]

@@ -64,6 +64,6 @@ The **Instant Gratification (IG)** series is founded upon a single engineering i
 ## ⚖️ License & Provenance
 
 * **Author & Lead Architect**: Dasik (Rifaditya)
-* **License**: GNU General Public License v3.0 (GPLv3)
+* **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Design Philosophy**: Instant Gratification (IG)
 * **Upstream Repository**: [GitHub Source Repository](https://github.com/Rifaditya/Instant-Gratification-combat-cooldown-adjuster)

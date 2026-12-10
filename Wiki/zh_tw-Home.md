@@ -50,5 +50,5 @@
 
 ## ⚖️ 開源協議與版權歸屬
 * **作者**: Dasik (Rifaditya)
-* **開源協議**: GNU General Public License v3.0 (GPLv3)
+* **開源協議**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **主站首頁**: [[返回英文總首頁|Home]]

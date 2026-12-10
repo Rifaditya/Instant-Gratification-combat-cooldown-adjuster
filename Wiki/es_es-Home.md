@@ -50,5 +50,5 @@ Bajo la política **1 Jar 1 Version**, cada versión objetivo cuenta con un árb
 
 ## ⚖️ Licencia y Autoría
 * **Autor**: Dasik (Rifaditya)
-* **Licencia**: GNU General Public License v3.0 (GPLv3)
+* **Licencia**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Portal Principal**: [[Volver al Inicio en Inglés|Home]]

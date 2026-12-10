@@ -50,5 +50,5 @@ Minecraft Fabric用 **Combat Cooldown Adjuster** の公式技術Wikiへようこ
 
 ## ⚖️ ライセンス & 著作権
 * **製作者**: Dasik (Rifaditya)
-* **ライセンス**: GNU General Public License v3.0 (GPLv3)
+* **ライセンス**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **メインポータル**: [[英語ポータルへ戻る|Home]]

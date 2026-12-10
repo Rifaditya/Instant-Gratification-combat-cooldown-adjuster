@@ -50,5 +50,5 @@ Berdasarkan kebijakan **1 Jar 1 Version**, setiap versi Minecraft yang didukung 
 
 ## ⚖️ Lisensi & Kepemilikan
 * **Pembuat**: Dasik (Rifaditya)
-* **Lisensi**: GNU General Public License v3.0 (GPLv3)
+* **Lisensi**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Portal Utama**: [[Kembali ke Beranda Bahasa Inggris|Home]]
